@@ -1,0 +1,15 @@
+DZD Neon — Android APK build
+
+1) Upload the contents of this folder to a NEW GitHub repository (or replace the old repository files).
+   Keep the .github/workflows/android-apk.yml file.
+2) In GitHub open Actions.
+3) Choose "Build Android APK".
+4) Press "Run workflow" (if it is not already running from the push).
+5) Open the completed workflow run, scroll to Artifacts, and download DZD-Neon-debug-APK.
+6) Extract the downloaded artifact ZIP and install app-debug.apk on your Android phone.
+   If Android asks, allow installing unknown apps for the browser/file manager you used.
+
+Notes:
+- This creates a debug APK for personal testing, not a Play Store release.
+- The app's web files are bundled locally in the APK. No web server is required to open the app.
+- This package has not been built on this computer; GitHub Actions performs the Android build.

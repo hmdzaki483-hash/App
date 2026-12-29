@@ -1,0 +1,6 @@
+{
+  "appId": "com.dzd.neonexpenses",
+  "appName": "سجل مصاريف DZD",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
